@@ -1,3 +1,4 @@
+[![Governance Checks](https://github.com)](https://github.com)
 > **Executive Reference Architecture** designed for a 750+ employee, multi-branch regional enterprise (**Savanna Regional Group Ltd**, Head Office + 5 Regional Branches) to deliver **99.95% infrastructure availability**, **ISO/IEC 27001, SOC 2 Type 2, TISAX & KDPA audit readiness**, and **automated operational governance**.
 
 ---
