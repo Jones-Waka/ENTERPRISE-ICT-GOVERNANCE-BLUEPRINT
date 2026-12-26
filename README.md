@@ -1,7 +1,3 @@
-# ENTERPRISE-ICT-GOVERNANCE-BLUEPRINT
-Enterprise ICT Strategy, ISO 27001 / SOC 2 / TISAX / KDPA Governance, FortiGate Segmentation, ITIL v4 SLAs &amp; Automated KPI Reporting Blueprint
-# Enterprise ICT Strategy & Governance Blueprint
-
 > **Executive Reference Architecture** designed for a 750+ employee, multi-branch regional enterprise (**Savanna Regional Group Ltd**, Head Office + 5 Regional Branches) to deliver **99.95% infrastructure availability**, **ISO/IEC 27001, SOC 2 Type 2, TISAX & KDPA audit readiness**, and **automated operational governance**.
 
 ---
