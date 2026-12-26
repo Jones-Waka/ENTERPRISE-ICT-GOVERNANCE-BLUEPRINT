@@ -1,1 +1,10 @@
+Category,Cost_Center,Type,Annual_Budget_USD,Pct_of_Total,Governance_Control_Mechanism
+Multi-Branch Dual-ISP Fiber & SD-WAN Links,Network & Connectivity,OPEX,84000,14.5%,Competitive multi-site RFP & monthly uptime SLA credits
+AWS Cloud Infrastructure & Off-Site Backups,Core Infrastructure,OPEX,110000,19.0%,Reserved instances & automated S3 lifecycle policies
+Enterprise ERP & Productivity Licenses (M365/Google/ERP),Business Systems,OPEX,145000,25.0%,Quarterly inactive-seat reclamation & role-tier audit
+FortiGate UTM, Endpoint Security & RMM Subscriptions,Cybersecurity & Ops,78000,13.4%,3-year co-termed bundle lock & vendor consolidation
+Branch Endpoint & Server Refresh (3-Year Lifecycle),End-User Computing,CAPEX,90000,15.5%,Standardized hardware catalog & NinjaRMM CMDB tracking
+Synology NAS, Biometric Access & CCTV Infrastructure,Physical & Backup Infra,38000,6.6%,TISAX/ISO physical security compliance & lifecycle plan
+External Compliance Audits & Penetration Testing,Governance & Risk,OPEX,20000,3.4%,Annual ISO 27001 / SOC 2 / KDPA audit schedule
+ICT Team Certifications & Contingency Buffer,ICT Management,OPEX,15000,2.6%,Aligned to Fortinet/AWS/Microsoft role certification plan
 
