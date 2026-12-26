@@ -5,10 +5,12 @@ on:
     branches: [ main ]
   pull_request:
     branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   validate-governance-telemetry:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -18,16 +20,29 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Validate Python Syntax
+        run: python3 -m py_compile 05-governance-automation/compliance_kpi_reporter.py
+
       - name: Run Governance KPI & SLA Reporter
         run: python3 05-governance-automation/compliance_kpi_reporter.py
 
-      - name: Validate CSV Integrity
+      - name: Validate Governance CSV Datasets
         run: |
-          python3 -c "
+          python3 - << 'EOF'
           import csv
-          for path in ['01-strategy-and-budget/annual-ict-budget-model.csv', '05-governance-automation/sample_audit_logs.csv']:
-              with open(path, encoding='utf-8') as f:
+          from pathlib import Path
+
+          datasets = [
+              "01-strategy-and-budget/annual-ict-budget-model.csv",
+              "05-governance-automation/sample_audit_logs.csv",
+              "06-risk-management/enterprise-ict-risk-register.csv",
+          ]
+
+          for file_path in datasets:
+              path = Path(file_path)
+              assert path.exists(), f"Missing required dataset: {file_path}"
+              with path.open(encoding="utf-8") as f:
                   rows = list(csv.DictReader(f))
-                  assert len(rows) > 0, f'{path} is empty'
-                  print(f'Verified {path}: {len(rows)} records valid')
-          "
+                  assert len(rows) > 0, f"Dataset is empty: {file_path}"
+                  print(f"[PASS] {file_path}: {len(rows)} records validated")
+          EOF
