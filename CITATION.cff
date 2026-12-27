@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Enterprise ICT & Information Security Governance Blueprint (ISO 27001, SOC 2, TISAX, KDPA)"
+message: "If you reference or adapt this enterprise ICT governance architecture, policies, or telemetry scripts, please cite this repository using the metadata below."
+type: software
+authors:
+  - family-names: "Kioko"
+    given-names: "Waka Jones"
+    alias: "Jones-Waka"
+    city: "Nairobi"
+    country: "KE"
+repository-code: "https://github.com"
+url: "https://github.com"
+abstract: >-
+  An end-to-end Enterprise ICT Strategy, GRC, and Security Engineering Reference Architecture
+  designed for multi-branch enterprises (2,000+ employees across Head Office and 5 regional
+  branches). Integrates FortiGate Zero-Trust network segmentation, Wazuh SIEM monitoring,
+  AWS hybrid cloud security, ITIL v4 service delivery, enterprise risk management, and
+  automated Python KPI/SLA telemetry aligned with ISO/IEC 27001:2022, SOC 2 Type 2, TISAX,
+  ISO/IEC 42001, and Kenya's Data Protection Act (KDPA, 2019).
+keywords:
+  - "ISO 27001"
+  - "SOC 2 Type 2"
+  - "TISAX"
+  - "Kenya Data Protection Act"
+  - "KDPA"
+  - "ICT Governance"
+  - "Information Security Architecture"
+  - "FortiGate"
+  - "Wazuh SIEM"
+  - "AWS Security"
+  - "AI Governance"
+  - "ISO 42001"
+  - "ITIL v4"
+  - "Enterprise Risk Management"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-27"
