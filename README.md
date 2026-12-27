@@ -1,4 +1,4 @@
-[![Governance Checks](https://github.com)](https://github.com)
+[![Governance Checks](https://github.com/Jones-Waka/ENTERPRISE-ICT-GOVERNANCE-BLUEPRINT/actions/workflows/governance-check.yml/badge.svg?branch=main)](https://github.com/Jones-Waka/ENTERPRISE-ICT-GOVERNANCE-BLUEPRINT/actions/workflows/governance-check.yml)
 
 # Enterprise ICT & Information Security Governance Blueprint (ISO 27001, SOC 2, TISAX, KDPA)
 
