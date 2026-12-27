@@ -36,7 +36,7 @@ flowchart TD
         C2["🛡️ 02. ISO 27001, SOC 2, TISAX & KDPA"]:::domain
         C3["🔒 03. FortiGate Zero-Trust & Wazuh SIEM"]:::domain
         C4["⚙️ 04. Freshdesk ITIL v4 & JML Lifecycle"]:::domain
-        C5["☁️ 07. AWS Security & AI Governance"]:::domain
+        C5["☁️ 07. Cloud Security & AI Governance"]:::domain
     end
 
     subgraph G3["Assurance & Executive Reporting"]
