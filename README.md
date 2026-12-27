@@ -1,7 +1,8 @@
 [![Governance Checks](https://github.com)](https://github.com)
 
-> **Executive Reference Architecture** designed for a 750+ employee, multi-branch regional enterprise (**Savanna Regional Group Ltd**, Head Office + 5 Regional Branches) to deliver **99.95% infrastructure availability**, **ISO/IEC 27001, SOC 2 Type 2, TISAX & KDPA audit readiness**, and **automated operational governance**.
+# Enterprise ICT & Information Security Governance Blueprint (ISO 27001, SOC 2, TISAX, KDPA)
 
+> **TL;DR — Executive Reference Architecture:** An open-source ICT strategy, GRC, and security engineering blueprint designed for multi-branch enterprises (**750+ employees**, Head Office + 5 regional branches). Combines **FortiGate Zero-Trust segmentation**, **Wazuh SIEM**, **AWS hybrid security**, and **ITIL v4 service delivery** with automated Python KPI telemetry to achieve **99.95% uptime** and continuous audit readiness across **ISO/IEC 27001:2022, SOC 2 Type 2, TISAX, ISO/IEC 42001, and Kenya's Data Protection Act (KDPA, 2019)**.
 ---
 
 ## 1. Business Context & Governance Alignment
@@ -84,3 +85,25 @@ cd 05-governance-automation
 python3 compliance_kpi_reporter.py
 ```
 *Note: All company names, IP addressing schemes, network topologies, and log datasets in this repository are synthetic reference models sanitized of any proprietary data.*
+
+---
+---
+
+## 6. Governance FAQ & Practitioner Use Cases
+
+### How does this blueprint align FortiGate segmentation and Wazuh SIEM with ISO 27001 and TISAX?
+In **[03-network-and-security-ops](./03-network-and-security-ops/)**, branch networks are isolated into dedicated VLANs (Corporate, Guest, Biometric/CCTV, and Management) enforced by **FortiGate NGFW** IPS, web filtering, and site-to-site IPsec VPN policies. All firewall events, endpoint alerts, and authentication logs stream into **Wazuh SIEM**, providing continuous monitoring and immutable audit trails required for **ISO/IEC 27001:2022 (Annex A.8)** and **TISAX physical/network security assessments**.
+
+### How are biometric access logs and employee PII governed under Kenya's Data Protection Act (KDPA, 2019)?
+**[02-policies-and-compliance](./02-policies-and-compliance/)** and **[04-service-delivery-and-itil](./04-service-delivery-and-itil/)** enforce strict data minimization, role-based access control, and a **<15-minute Joiner-Mover-Leaver (JML)** revocation SLA across Active Directory and biometric terminals. Biometric and CCTV traffic is segmented onto isolated VLANs with encrypted storage, retention schedules, and Data Protection Impact Assessment (DPIA) controls aligned with **KDPA (2019)**.
+
+### How does this framework govern Generative AI and hybrid AWS workloads?
+**[07-cloud-and-ai-governance](./07-cloud-and-ai-governance/)** establishes an **AWS hybrid security baseline** (Transit Gateway IPsec VPN, IAM Identity Center SSO, KMS customer-managed keys, and CloudTrail/GuardDuty ingestion into Wazuh SIEM) alongside an **Enterprise AI Governance Policy** aligned with **ISO/IEC 42001** and **KDPA**. It blocks unauthorized consumer AI tools at the FortiGate perimeter and prohibits restricted PII, biometric data, or client assets from entering public LLMs.
+
+### How can IT Managers automate compliance evidence and executive SLA reporting?
+**[05-governance-automation](./05-governance-automation/)** provides a Python telemetry pipeline (`compliance_kpi_reporter.py`) that ingests raw ITSM and operational logs to calculate MTTR, patch compliance, and SLA adherence automatically—replacing manual spreadsheet reporting for monthly board reviews and quarterly **SOC 2 Type 2** / **ISO 27001** audits.
+
+### Who is this reference architecture built for?
+* **IT Managers & Heads of ICT:** Standardizing multi-branch operations, ITIL v4 service delivery, FinOps cost optimization, and vendor SLAs across regional hubs.
+* **Information Security & GRC Leads:** Mapping technical controls across **ISO 27001, SOC 2, TISAX, KDPA, and ISO 42001** into a unified risk register (**[06-risk-management](./06-risk-management/)**) and audit-ready policy suite.
+* **Cloud & Network Security Architects:** Implementing defense-in-depth across hybrid **AWS + FortiGate** environments with centralized SIEM visibility.
