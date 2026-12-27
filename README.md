@@ -1,5 +1,3 @@
-
-
 > **Executive Reference Architecture** designed for a 750+ employee, multi-branch regional enterprise (**Savanna Regional Group Ltd**, Head Office + 5 Regional Branches) to deliver **99.95% infrastructure availability**, **ISO/IEC 27001, SOC 2 Type 2, TISAX & KDPA audit readiness**, and **automated operational governance**.
 
 ---
@@ -18,14 +16,38 @@ Leading ICT across distributed branches and hybrid cloud environments requires t
 
 ```mermaid
 flowchart TD
-    A[Executive Leadership & Risk Governance] --> B[Corporate ICT & InfoSec Policies]
-    B --> C1[01. Multi-Branch Roadmap & FinOps]
-    B --> C2[02. ISO 27001, SOC 2, TISAX & KDPA]
-    B --> C3[03. FortiGate Zero-Trust & Wazuh SIEM]
-    B --> C4[04. Freshdesk ITIL v4 & JML Lifecycle]
-    C1 & C2 & C3 & C4 --> D[05. Automated SLA & Audit Telemetry]
-    D --> E[Monthly Executive ICT Scorecard]
-    E -.->|Continuous Improvement| B
+    classDef exec fill:#1e3a8a,stroke:#60a5fa,stroke-width:2px,color:#ffffff,font-weight:bold
+    classDef policy fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+    classDef domain fill:#1f2937,stroke:#9ca3af,stroke-width:1.5px,color:#f9fafb
+    classDef telemetry fill:#6d28d9,stroke:#a78bfa,stroke-width:2px,color:#ffffff
+    classDef outcome fill:#065f46,stroke:#34d399,stroke-width:2px,color:#ffffff,font-weight:bold
+
+    subgraph G1["Strategy & Governance Baseline"]
+        A["🏛️ Executive Leadership & Risk Committee"]:::exec
+        B["📜 Corporate ICT & InfoSec Policies"]:::policy
+        R["⚖️ 06. Enterprise ICT Risk Register"]:::policy
+        A --> B
+        A <--> R
+        R -.->|Risk-Driven Controls| B
+    end
+
+    subgraph G2["Operational Execution Domains"]
+        C1["📊 01. Multi-Branch Roadmap & FinOps"]:::domain
+        C2["🛡️ 02. ISO 27001, SOC 2, TISAX & KDPA"]:::domain
+        C3["🔒 03. FortiGate Zero-Trust & Wazuh SIEM"]:::domain
+        C4["⚙️ 04. Freshdesk ITIL v4 & JML Lifecycle"]:::domain
+        C5["☁️ 07. AWS Security & AI Governance"]:::domain
+    end
+
+    subgraph G3["Assurance & Executive Reporting"]
+        D["🤖 05. Automated SLA & Audit Telemetry"]:::telemetry
+        E["📈 Monthly Executive ICT Scorecard"]:::outcome
+        D --> E
+    end
+
+    B --> C1 & C2 & C3 & C4 & C5
+    C1 & C2 & C3 & C4 & C5 --> D
+    E -.->|Continuous Improvement & CAPA| A
 ```
 
 ---
@@ -49,6 +71,8 @@ flowchart TD
 * **[03-network-and-security-ops](./03-network-and-security-ops/)**: Branch VLAN micro-segmentation, FortiGate NGFW hardening (IPS, Web Filtering, VPN), Wazuh SIEM logging, and biometric/CCTV network isolation.
 * **[04-service-delivery-and-itil](./04-service-delivery-and-itil/)**: Freshdesk ITIL priority matrix, governance RACI chart, and Joiner-Mover-Leaver (JML) asset SOP.
 * **[05-governance-automation](./05-governance-automation/)**: Python compliance reporting script converting raw ITSM incident logs into an executive SLA scorecard.
+* **[06-risk-management](./06-risk-management/)**: Enterprise ICT risk register mapping likelihood, impact, treatment owners, and residual risk across infrastructure and compliance domains.
+* **[07-cloud-and-ai-governance](./07-cloud-and-ai-governance/)**: AWS hybrid security controls and generative AI acceptable-use governance aligned with KDPA and ISO/IEC 42001.
 
 ---
 
